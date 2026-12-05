@@ -542,19 +542,19 @@ Example response from the API reference, abridged — real values depend on the 
 | `agent[].type` | string |  |
 | `agent[].agent_id` | string |  |
 | `agent[].office_id` | string |  |
-| `agent[].agent_name` | object |  |
+| `agent[].agent_name` | null |  |
 | `agent[].agent_email` | string |  |
-| `agent[].agent_phone` | object |  |
+| `agent[].agent_phone` | null |  |
 | `agent[].office_name` | string |  |
-| `agent[].office_phone` | object |  |
+| `agent[].office_phone` | null |  |
 | `flags` | object |  |
-| `flags.is_auction` | object |  |
+| `flags.is_auction` | null |  |
 | `flags.is_pending` | boolean |  |
-| `flags.is_contingent` | object |  |
-| `flags.is_non_deeded` | object |  |
-| `flags.is_short_sale` | object |  |
-| `flags.is_coming_soon` | object |  |
-| `flags.is_foreclosure` | object |  |
+| `flags.is_contingent` | null |  |
+| `flags.is_non_deeded` | null |  |
+| `flags.is_short_sale` | null |  |
+| `flags.is_coming_soon` | null |  |
+| `flags.is_foreclosure` | null |  |
 | `flags.is_new_listing` | boolean |  |
 
 ## Realtor Search API
