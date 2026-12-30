@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.realtor.com/realestateandhomes-search/New-York_NY",
+  "query": "https://www.realtor.com/realestateandhomes-search/Brooklyn_NY",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/realtor/search?${params}`, {
